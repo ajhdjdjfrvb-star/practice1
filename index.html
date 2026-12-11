@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="你的名字的個人作品集與前端開發簡介">
+  <title>你的名字 | 前端工程師 & 創作者</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 導覽列 -->
+  <header class="navbar">
+    <div class="logo"><a href="#hero">MyBrand</a></div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">關於我</a>
+      <a href="#skills">專業技能</a>
+      <a href="#projects">作品集</a>
+      <a href="#contact">聯絡我</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="切換選單">☰</button>
+  </header>
+
+  <!-- 首屏視覺區 -->
+  <section id="hero" class="hero">
+    <!-- 若暫無圖片，可先使用預設佔位圖網址 -->
+    <img src="https://placehold.co/150x150" alt="個人頭像" class="avatar">
+    <h1>你好，我是 <span>你的名字</span></h1>
+    <p class="subtitle">前端工程師 / 介面設計師 / 數位創作者</p>
+    <p class="intro">專注於打造簡潔、流暢且具美感的前端網頁體驗，熱衷將創意轉化為實際可用的產品。</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn primary">查看作品</a>
+      <a href="#contact" class="btn outline">與我聯繫</a>
+    </div>
+  </section>
+
+  <!-- 關於我 -->
+  <section id="about" class="container">
+    <h2 class="section-title">關於我</h2>
+    <div class="about-content">
+      <p>你好！我是一名熱愛網頁技術的開發者。擁有良好的程式架構思維與視覺敏感度，喜歡從使用者角度出發設計直覺的操作介面。</p>
+      <p>在日常開發中，我注重程式碼的可維護性與網頁載入效能，並持續探索最新的前端生態系。</p>
+    </div>
+  </section>
+
+  <!-- 專業技能 -->
+  <section id="skills" class="bg-alt">
+    <div class="container">
+      <h2 class="section-title">專業技能</h2>
+      <div class="skills-list">
+        <span class="skill-tag">HTML5 / Semantic Web</span>
+        <span class="skill-tag">CSS3 / Flexbox & Grid</span>
+        <span class="skill-tag">JavaScript (ES6+)</span>
+        <span class="skill-tag">RWD 響應式網頁設計</span>
+        <span class="skill-tag">Git / GitHub</span>
+        <span class="skill-tag">UI/UX 基礎設計</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品集 -->
+  <section id="projects" class="container">
+    <h2 class="section-title">精選作品</h2>
+    <div class="project-grid">
+      <article class="card">
+        <img src="https://placehold.co/600x360" alt="專案一預覽" class="card-img">
+        <div class="card-body">
+          <h3>個人任務管理看板</h3>
+          <p>使用原生 JavaScript 與 LocalStorage 打造的輕量級待辦事項與進度追蹤工具。</p>
+          <div class="card-links">
+            <a href="#" target="_blank">線上預覽 →</a>
+            <a href="#" target="_blank">原始碼</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://placehold.co/600x360" alt="專案二預覽" class="card-img">
+        <div class="card-body">
+          <h3>極簡天氣查詢應用</h3>
+          <p>串接公開氣象 API，提供即時天氣預報與動態背景切換的響應式網頁應用。</p>
+          <div class="card-links">
+            <a href="#" target="_blank">線上預覽 →</a>
+            <a href="#" target="_blank">原始碼</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 聯絡方式 -->
+  <section id="contact" class="bg-alt">
+    <div class="container contact-box">
+      <h2 class="section-title">聯絡我</h2>
+      <p>目前開放專案合作與工作機會交流，歡迎隨時來信或透過社群平台找到我！</p>
+      <a href="mailto:your.email@example.com" class="btn primary">發送 Email</a>
+      <div class="social-links">
+        <a href="https://github.com" target="_blank">GitHub</a>
+        <span>•</span>
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 頁尾 -->
+  <footer>
+    <p>&copy; 2026 你的名字. Built with HTML, CSS & JS.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
